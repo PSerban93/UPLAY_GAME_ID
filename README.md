@@ -205,7 +205,9 @@ List of GAME ID's in Uplay by Ubisoft
 5850 - Rayman Jungle Run  
 5860 - Rayman Fiesta Run  
 6220 - Rayman 30th Anniversary Edition (Uplay Connect)  
-61578 - Rabbids: Party of Legends
+61578 - Rabbids: Party of Legends  
+5782 - Rayman Legends Retold (Uplay Connect)  
+66807 - Rayman Origins Enhanced (Uplay Connect)
 
 # Might and Magic Franchise
 
